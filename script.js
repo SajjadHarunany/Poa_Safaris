@@ -1,10 +1,25 @@
 document.addEventListener("DOMContentLoaded", () => {
+    // --- Branded welcome splash (All Pages) ---
+    const splashScreen = document.getElementById('splash-screen');
+    if (splashScreen) {
+        window.setTimeout(() => {
+            splashScreen.classList.add('is-hidden');
+            window.setTimeout(() => splashScreen.remove(), 260);
+        }, 2000);
+    }
+
     // --- Mobile Menu Toggle (All Pages) ---
     const menu = document.getElementById('mobile-menu');
     const navLinks = document.querySelector('.nav-links');
     if (menu && navLinks) {
         menu.addEventListener('click', () => {
             navLinks.classList.toggle('active');
+        });
+
+        navLinks.addEventListener('click', (event) => {
+            if (event.target.closest('a')) {
+                navLinks.classList.remove('active');
+            }
         });
     }
 
