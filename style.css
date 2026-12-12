@@ -352,6 +352,27 @@ main {
     .about-layout { grid-template-columns: repeat(2, 1fr); }
 }
 
+@media (min-width: 992px) {
+    #about.section,
+    #car-hire.section,
+    #photographer-promo.section {
+        padding-block: 3.5rem;
+    }
+
+    #about .about-image,
+    #car-hire .about-image,
+    #photographer-promo .about-image {
+        display: flex;
+        justify-content: center;
+    }
+
+    #about .about-image img,
+    #car-hire .about-image img,
+    #photographer-promo .about-image img {
+        max-width: 440px;
+    }
+}
+
 .about-text h2 {
     color: var(--dark);
     margin-bottom: 1.5rem;
