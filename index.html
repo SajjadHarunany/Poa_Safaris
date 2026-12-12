@@ -3,23 +3,22 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="referrer" content="no-referrer">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; script-src-attr 'none'; style-src 'self' https://cdnjs.cloudflare.com; font-src 'self' https://cdnjs.cloudflare.com; img-src 'self'; connect-src 'self'; frame-src https://www.google.com; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'">
     <title>Poa Safaris, Tours & Car Hire Ltd | Kenya</title>
     <meta name="description" content="Design a custom private safari in Kenya. Enjoy personalized tours to Tsavo, Amboseli, Masai Mara and reliable car hire.">
     <meta name="keywords" content="Kenya safari, private tours, custom safari, car hire Kenya, Masai Mara, Amboseli, Tsavo, Poa Safaris">
     <!-- Link to your CSS file -->
+    <link rel="preload" as="image" href="Pics/optimized/Maasai_Mara_National_Reserve_Kenya.jpg" fetchpriority="high">
+    <link rel="preload" as="image" href="Poa_logo-nobg.png" fetchpriority="high">
     <link rel="stylesheet" href="style.css">
     <!-- Preconnect to Google Fonts for faster loading -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <!-- Google Fonts (Poppins) -->
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
     <!-- FontAwesome Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
     <!-- Favicon (used in the browser tab) -->
     <link rel="icon" type="image/jpeg" href="Poalogo.jpeg">
     <!-- Content Security Policy -->
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' https: data:; connect-src 'self' https://www.google.com; frame-src 'self' https://www.google.com; object-src 'none'; base-uri 'self'; form-action 'self'">
-
     <!-- JSON-LD Structured Data for SEO -->
     <script type="application/ld+json">
     {
@@ -110,7 +109,7 @@
             </div>
             <div class="about-text">
                 <p class="subtitle-caps">WHY TRAVEL WITH US?</p>
-                <h2 class="section-title" style="margin-bottom: 1.5rem;">Your Trusted Kenya Safari Experts</h2>
+                <h2 class="section-title section-title--compact">Your Trusted Kenya Safari Experts</h2>
                 <p>Founded on a passion for conservation and wildlife, we provide highly personalized safari advice. We construct itineraries catering to your special needs, paying extra attention to detail from beginning to end.</p>
                 
                 <ul class="about-list">
@@ -153,9 +152,9 @@
 
     <!-- Client Testimonials (Horizontal Scrolling Marquee) -->
     <section class="section overflow-hidden">
-        <div class="container text-center" style="margin-bottom: 2rem;">
+        <div class="container text-center testimonials-intro">
             <p class="subtitle-caps">TESTIMONIALS</p>
-            <h2 class="section-title" style="margin-bottom: 0;">What Our Clients Say</h2>
+            <h2 class="section-title section-title--tight">What Our Clients Say</h2>
         </div>
         
         <div class="marquee-wrapper">
@@ -165,7 +164,7 @@
                 <div class="testi-card">
                     <p>"Our family had a great experience with POA Safaris in Tsavo and Mombasa. Saleem was professional, courteous, and had great knowledge of the wildlife. He truly went out of his way."</p>
                     <div class="testi-author">
-                        <img src="https://ui-avatars.com/api/?name=Hemant+Mistry&background=e67e22&color=fff&rounded=true" alt="Hemant">
+                        <span class="testi-avatar" aria-hidden="true">HM</span>
                         <div>
                             <h4>Hemant Mistry</h4>
                             <span>Canada</span>
@@ -176,7 +175,7 @@
                 <div class="testi-card">
                     <p>"Exceptional service, comfortable and clean new vehicles. Owners, drivers, staff - very hospitable, conducive, and very responsive to personal needs. Highly recommended."</p>
                     <div class="testi-author">
-                        <img src="https://ui-avatars.com/api/?name=Tushar+Pujara&background=2c3e50&color=fff&rounded=true" alt="Tushar">
+                        <span class="testi-avatar" aria-hidden="true">TP</span>
                         <div>
                             <h4>Tushar Pujara</h4>
                             <span>Kenya</span>
@@ -187,7 +186,7 @@
                 <div class="testi-card">
                     <p>"We booked our Masai Mara Safari package of 2 nights from Saleem and all I can say is that we had the best time of our life and every penny spent was worth it."</p>
                     <div class="testi-author">
-                        <img src="https://ui-avatars.com/api/?name=Imran+Rizwana&background=25d366&color=fff&rounded=true" alt="Imran">
+                        <span class="testi-avatar" aria-hidden="true">IR</span>
                         <div>
                             <h4>Imran & Rizwana</h4>
                             <span>Oman</span>
@@ -199,7 +198,7 @@
                 <div class="testi-card">
                     <p>"Our family had a great experience with POA Safaris in Tsavo and Mombasa. Saleem was professional, courteous, and had great knowledge of the wildlife. He truly went out of his way."</p>
                     <div class="testi-author">
-                        <img src="https://ui-avatars.com/api/?name=Hemant+Mistry&background=e67e22&color=fff&rounded=true" alt="Hemant">
+                        <span class="testi-avatar" aria-hidden="true">HM</span>
                         <div>
                             <h4>Hemant Mistry</h4>
                             <span>Canada</span>
@@ -210,7 +209,7 @@
                 <div class="testi-card">
                     <p>"Exceptional service, comfortable and clean new vehicles. Owners, drivers, staff - very hospitable, conducive, and very responsive to personal needs. Highly recommended."</p>
                     <div class="testi-author">
-                        <img src="https://ui-avatars.com/api/?name=Tushar+Pujara&background=2c3e50&color=fff&rounded=true" alt="Tushar">
+                        <span class="testi-avatar" aria-hidden="true">TP</span>
                         <div>
                             <h4>Tushar Pujara</h4>
                             <span>Kenya</span>
@@ -221,7 +220,7 @@
                 <div class="testi-card">
                     <p>"We booked our Masai Mara Safari package of 2 nights from Saleem and all I can say is that we had the best time of our life and every penny spent was worth it."</p>
                     <div class="testi-author">
-                        <img src="https://ui-avatars.com/api/?name=Imran+Rizwana&background=25d366&color=fff&rounded=true" alt="Imran">
+                        <span class="testi-avatar" aria-hidden="true">IR</span>
                         <div>
                             <h4>Imran & Rizwana</h4>
                             <span>Oman</span>
@@ -238,7 +237,7 @@
         <div class="container about-layout">
             <div class="about-text">
                 <p class="subtitle-caps">COMFORT & SAFETY</p>
-                <h2 class="section-title" style="margin-bottom: 1.5rem;">Our Safari Vehicles</h2>
+                <h2 class="section-title section-title--compact">Our Safari Vehicles</h2>
                 <p>We use modern, well-maintained 4x4 Toyota Land Cruisers and safari vans, customized for comfort, safety, and optimal wildlife viewing.</p>
                 
                 <ul class="about-list">
@@ -246,10 +245,10 @@
                     <li><div class="icon-circle-small"><i class="fas fa-camera"></i></div> <div><h4>Pop-up Roof</h4><p>For 360-degree views and photography.</p></div></li>
                     <li><div class="icon-circle-small"><i class="fas fa-charging-station"></i></div> <div><h4>Charging Ports</h4><p>Keep your devices charged on the go.</p></div></li>
                 </ul>
-                <a href="https://wa.me/254722452828?text=I'm%20interested%20in%20car%20hire" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="margin-top: 1rem;">Inquire About Car Hire</a>
+                <a href="https://wa.me/254722452828?text=I'm%20interested%20in%20car%20hire" target="_blank" rel="noopener noreferrer" class="btn btn-primary mt-1">Inquire About Car Hire</a>
             </div>
             <div class="about-image">
-                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjjGqdlAd8eBhYlrHgprNXrhlJpMGM3TEbJcNlSgK3Eg&s=10" alt="White safari land cruiser with pop-up roof" class="rounded-img" loading="lazy" width="555" height="370">
+                <img src="Pics/Feature.jpg" alt="Poa Safaris Land Cruiser on safari" class="rounded-img" loading="lazy" width="555" height="370">
             </div>
         </div>
     </section>
@@ -262,14 +261,14 @@
             </div>
             <div class="about-text">
                 <p class="subtitle-caps">CAPTURE YOUR MEMORIES</p>
-                <h2 class="section-title" style="margin-bottom: 1.5rem;">Professional Photography Service</h2>
+                <h2 class="section-title section-title--compact">Professional Photography Service</h2>
                 <p>Immortalize your Kenyan adventure. Hire our dedicated photographer, Suleiman Saleem, to capture your journey with stunning, professional-quality photos. From breathtaking landscapes to candid moments, you'll receive a beautiful gallery of memories to cherish forever.</p>
                 
                 <ul class="about-list">
                     <li><div class="icon-circle-small"><i class="fas fa-camera-retro"></i></div> <div><h4>Wildlife & Portraits</h4><p>Expertise in both wildlife action shots and beautiful portraits.</p></div></li>
                     <li><div class="icon-circle-small"><i class="fas fa-images"></i></div> <div><h4>High-Resolution Gallery</h4><p>Receive a full gallery of edited, high-resolution images.</p></div></li>
                 </ul>
-                <a href="photographer.html" class="btn btn-primary" style="margin-top: 1rem;">Meet The Photographer</a>
+                <a href="photographer.html" class="btn btn-primary mt-1">Meet The Photographer</a>
             </div>
         </div>
     </section>
@@ -282,17 +281,17 @@
             <div class="details-box">
                 <h2>Get In Touch</h2>
                 <p><strong>Poa Safaris, Tours & Car Hire Ltd</strong></p>
-                <p><i class="fas fa-map-marker-alt text-primary"></i> <a href="https://maps.app.goo.gl/Ln6xXHCZymjDhqwm7" target="_blank" rel="noopener noreferrer">Shaan Auto Parts, Jomo Kenyatta Ave, Mombasa</a></p>                
+                <p><i class="fas fa-map-marker-alt text-primary"></i> <a href="https://maps.app.goo.gl/KV2dJz4EhAqJwdvg6" target="_blank" rel="noopener noreferrer">Shaan Auto Parts, Jomo Kenyatta Ave, Mombasa</a></p>
                 <p><i class="fas fa-phone text-primary"></i> <a href="tel:+254722452828">+254 722 452828</a></p>
                 <p><i class="far fa-envelope text-primary"></i> <a href="mailto:info@poasafaris.co.ke">info@poasafaris.co.ke</a></p>
                 <p><i class="fab fa-whatsapp text-primary"></i> <a href="https://wa.me/254722452828" target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a></p>
                 <p><i class="fab fa-instagram text-primary"></i> <a href="https://www.instagram.com/_poasafaris_/" target="_blank" rel="noopener noreferrer">Follow on Instagram</a></p>
-                <a href="https://wa.me/254722452828" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp" style="margin-top: 2rem;"><i class="fab fa-whatsapp"></i> Instant Support via WhatsApp</a>
+                <a href="https://wa.me/254722452828" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp mt-2"><i class="fab fa-whatsapp"></i> Instant Support via WhatsApp</a>
             </div>
 
             <!-- Google Map Embed -->
             <div class="map-container">
-                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3979.831034533019!2d39.6610003758693!3d-4.05830994544716!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x184012dd25407077%3A0x89437142d139318!2sShaan%20Auto%20Parts!5e0!3m2!1sen!2ske!4v1721154952401!5m2!1sen!2ske" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                <iframe src="https://www.google.com/maps?q=-4.0513966,39.6657054&z=17&output=embed" title="Shaan Auto Parts location in Mombasa" allowfullscreen loading="lazy" referrerpolicy="no-referrer"></iframe>
             </div>
         </div>
     </section>
@@ -302,7 +301,7 @@
         <div class="container footer-grid">
             <div class="footer-col">
                 <a href="index.html" class="logo">
-                    <img src="Poa_logo-nobg.png" alt="Poa Safaris Logo" class="footer-logo" style="max-height: 50px; width: auto;" loading="lazy">
+                    <img src="Poa_logo-nobg.png" alt="Poa Safaris Logo" class="footer-logo" loading="lazy" width="849" height="294">
                 </a>
                 <p>Hand-crafted private custom safaris, day trips, and premium car hire based in Mombasa, Kenya.</p>
             </div>
@@ -323,7 +322,7 @@
                 <ul class="footer-contact-list">
                     <li>
                         <i class="fas fa-map-marker-alt"></i>
-                        <a href="https://maps.app.goo.gl/Ln6xXHCZymjDhqwm7" target="_blank" rel="noopener noreferrer">Shaan Auto Parts, Jomo Kenyatta Ave, Mombasa</a>
+                        <a href="https://maps.app.goo.gl/KV2dJz4EhAqJwdvg6" target="_blank" rel="noopener noreferrer">Shaan Auto Parts, Jomo Kenyatta Ave, Mombasa</a>
                     </li>
                     <li>
                         <i class="fas fa-phone"></i>
@@ -346,7 +345,7 @@
         </div>
         <div class="footer-bottom container">
             <p>&copy; 2024 Poa Safaris, Tours & Car Hire Ltd. All Rights Reserved.</p>
-        </div>
+            <a href="privacy.html">Privacy</a>
     </footer>
 
     <!-- Floating Actions -->

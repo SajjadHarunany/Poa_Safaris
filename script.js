@@ -91,14 +91,14 @@ document.addEventListener("DOMContentLoaded", () => {
 
         galleryItems.forEach(img => {
             img.addEventListener('click', () => {
-                lightbox.style.display = 'flex';
+                lightbox.classList.add('is-open');
                 lightboxImg.src = img.src;
-                lightboxCaption.innerHTML = img.alt; // Use alt text for caption
+                lightboxCaption.textContent = img.alt; // Use alt text for caption
             });
         });
 
         const closeLightbox = () => {
-            lightbox.style.display = 'none';
+            lightbox.classList.remove('is-open');
         };
 
         const lightboxCloseButton = document.querySelector('.lightbox-close');
@@ -114,7 +114,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
         // Close with escape key
         document.addEventListener('keydown', (e) => {
-            if (e.key === 'Escape' && lightbox.style.display === 'flex') {
+            if (e.key === 'Escape' && lightbox.classList.contains('is-open')) {
                 closeLightbox();
             }
         });

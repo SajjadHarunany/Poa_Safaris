@@ -3,17 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="referrer" content="no-referrer">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; script-src-attr 'none'; style-src 'self' https://cdnjs.cloudflare.com; font-src 'self' https://cdnjs.cloudflare.com; img-src 'self'; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'">
     <title>Kenya Safari Photo Gallery | Poa Safaris</title>
     <meta name="description" content="View a stunning collection of wildlife and landscape photos from our Kenyan safaris. See lions, elephants, leopards, and more, captured by Suleiman Saleem.">
     <meta name="keywords" content="safari gallery, kenya wildlife photography, lion photos, elephant pictures, poa safaris gallery">
     <link rel="icon" type="image/jpeg" href="Poalogo.jpeg">
+    <link rel="preload" as="image" href="Pics/lioness&cub.jpeg" fetchpriority="high">
     <link rel="stylesheet" href="style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
     <!-- Content Security Policy -->
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' https: data:; connect-src 'self' https://www.google.com; frame-src 'self' https://www.google.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 </head>
 <body>
 
@@ -57,7 +56,7 @@
     <section class="section">
         <div class="container text-center">
             <h2 class="section-title">A Collection of Moments</h2>
-            <p style="margin-top: -2rem; margin-bottom: 3rem;">Photo Credits: <strong>Suleiman Saleem</strong> | Safari Credits: <strong>Poa Safaris</strong></p>
+            <p class="gallery-credits">Photo Credits: <strong>Suleiman Saleem</strong> | Safari Credits: <strong>Poa Safaris</strong></p>
             
             <div class="gallery-grid">
                 <!-- Image 1 -->
@@ -70,11 +69,11 @@
                 </div>
                 <!-- Image 3 -->
                 <div class="gallery-item">
-                    <img src="Pics/Leopard.jpg" alt="Leopard resting on a tree branch" loading="lazy" width="375" height="250">
+                    <img src="Pics/optimized/Leopard.jpg" alt="Leopard resting on a tree branch" loading="lazy" width="375" height="250">
                 </div>
                 <!-- Image 4 -->
                 <div class="gallery-item">
-                    <img src="Pics/antelope.jpg" alt="Topi antelope in the savanna" loading="lazy" width="375" height="250">
+                    <img src="Pics/optimized/antelope.jpg" alt="Topi antelope in the savanna" loading="lazy" width="375" height="250">
                 </div>
                 <!-- Image 5 -->
                 <div class="gallery-item">
@@ -114,7 +113,7 @@
                 </div>
                 <!-- Image 14 -->
                 <div class="gallery-item">
-                    <img src="Pics/Lion.jpg" alt="Close-up of a male lion's face" loading="lazy" width="375" height="250">
+                    <img src="Pics/optimized/Lion.jpg" alt="Close-up of a male lion's face" loading="lazy" width="375" height="250">
                 </div>
                 <!-- Image 15 -->
                 <div class="gallery-item">          
@@ -126,7 +125,7 @@
                 </div>
                 <!-- Image 17 -->
                 <div class="gallery-item">
-                    <img src="Pics/birds.jpg" alt="A colorful lilac-breasted roller bird on a branch" loading="lazy" width="375" height="250">
+                    <img src="Pics/optimized/birds.jpg" alt="A colorful lilac-breasted roller bird on a branch" loading="lazy" width="375" height="250">
                 </div>
                 <!-- Image 18 -->
                 <div class="gallery-item">
@@ -134,7 +133,7 @@
                 </div>
                 <!-- Image 19 -->
                 <div class="gallery-item">
-                    <img src="Pics/zebras.jpg" alt="A herd of zebras grazing" loading="lazy" width="375" height="250">
+                    <img src="Pics/optimized/zebras.jpg" alt="A herd of zebras grazing" loading="lazy" width="375" height="250">
                 </div>
                 <!-- Image 20 -->
                 <div class="gallery-item">
@@ -146,7 +145,7 @@
                 </div>
                 <!-- Image 22 -->
                 <div class="gallery-item">
-                    <img src="Pics/lanscape.jpg" alt="Acacia tree in the savanna at sunset" loading="lazy" width="375" height="250">
+                    <img src="Pics/optimized/lanscape.jpg" alt="Acacia tree in the savanna at sunset" loading="lazy" width="375" height="250">
                 </div>
                 <!-- Image 23 -->
                 <div class="gallery-item">
@@ -172,7 +171,7 @@
         <div class="container footer-grid">
             <div class="footer-col">
                 <a href="index.html" class="logo">
-                    <img src="Poa_logo-nobg.png" alt="Poa Safaris Logo" class="footer-logo" style="max-height: 50px; width: auto;" loading="lazy">
+                    <img src="Poa_logo-nobg.png" alt="Poa Safaris Logo" class="footer-logo" loading="lazy" width="849" height="294">
                 </a>
                 <p>Hand-crafted private custom safaris, day trips, and premium car hire based in Mombasa, Kenya.</p>
             </div>
@@ -193,7 +192,7 @@
                 <ul class="footer-contact-list">
                     <li>
                         <i class="fas fa-map-marker-alt"></i>
-                        <a href="https://maps.app.goo.gl/Ln6xXHCZymjDhqwm7" target="_blank" rel="noopener noreferrer">Shaan Auto Parts, Jomo Kenyatta Ave, Mombasa</a>
+                        <a href="https://maps.app.goo.gl/KV2dJz4EhAqJwdvg6" target="_blank" rel="noopener noreferrer">Shaan Auto Parts, Jomo Kenyatta Ave, Mombasa</a>
                     </li>
                     <li>
                         <i class="fas fa-phone"></i>
@@ -220,7 +219,7 @@
         </div>
         <div class="footer-bottom container">
             <p>&copy; 2026 Poa Safaris, Tours & Car Hire Ltd. All Rights Reserved.</p>
-        </div>
+            <a href="privacy.html">Privacy</a>
     </footer>
 
     <!-- Floating WhatsApp Button -->

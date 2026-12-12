@@ -103,6 +103,13 @@ main {
     margin-bottom: 2.5rem;
 }
 
+.section-title--compact { margin-bottom: 1.5rem; }
+.section-title--tight { margin-bottom: 0; }
+.testimonials-intro { margin-bottom: 2rem; }
+.gallery-credits { margin-top: -2rem; margin-bottom: 3rem; }
+.mt-1 { margin-top: 1rem; }
+.mt-1-5 { margin-top: 1.5rem; }
+
 .serif-title {
     font-family: "Playfair Display", serif;
 }
@@ -152,6 +159,29 @@ main {
     width: auto;
     display: block;
 }
+
+.footer-logo--portrait { border-radius: 50%; }
+
+.photographer-page {
+    --primary: #a16e5d;
+    --primary-hover: #895d4e;
+    --navy: #2a2a2a;
+    --footer-bg: #222222;
+}
+
+.photographer-page .float-btn.float-wa { background-color: var(--primary); }
+.photographer-page .float-btn.float-wa:hover { background-color: var(--primary-hover); }
+
+.photographer-page .social-links-footer a {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 1.5rem;
+    margin: 0 10px;
+    transition: var(--transition);
+}
+
+.photographer-page .social-links-footer a:hover { color: var(--primary); }
+.social-links-footer--photographer { margin-bottom: 2rem; padding-bottom: 2rem; border-bottom: 1px solid rgba(255,255,255,0.1); }
+.footer-brand { margin-bottom: 1.5rem; }
 
 .home-navbar .logo-img {
     transform: scale(1);
@@ -282,7 +312,7 @@ main {
 
 .hero {
     position: relative;
-    background: url('Pics/Maasai_Mara_National_Reserve_Kenya.jpg') no-repeat center center/cover;
+    background: url('Pics/optimized/Maasai_Mara_National_Reserve_Kenya.jpg') no-repeat center center/cover;
     height: 90vh;
     display: flex;
     align-items: center;
@@ -318,7 +348,7 @@ main {
 /* Inner Page Hero (About, Contact, etc.) */
 .page-hero {
     position: relative;
-    background: url('Pics/Maasai_Mara_National_Reserve_Kenya.jpg') no-repeat center center/cover;
+    background: url('Pics/optimized/Maasai_Mara_National_Reserve_Kenya.jpg') no-repeat center center/cover;
     min-height: clamp(300px, 40vh, 430px);
     display: flex;
     align-items: center;
@@ -329,9 +359,9 @@ main {
 
 .page-hero--about { background-image: url('Pics/view.jpeg'); }
 .page-hero--blog { background-image: url('Pics/Sunset.jpeg'); }
-.page-hero--blog-post { background-image: url('Pics/Maasai_Mara_National_Reserve_Kenya.jpg'); }
-.page-hero--contact { background-image: url('Pics/Mombasa_skyline.jpg'); }
-.page-hero--destinations { background-image: url('Pics/Maasai_Mara_National_Reserve_Kenya.jpg'); }
+.page-hero--blog-post { background-image: url('Pics/optimized/Maasai_Mara_National_Reserve_Kenya.jpg'); }
+.page-hero--contact { background-image: url('Pics/optimized/Mombasa_skyline.jpg'); }
+.page-hero--destinations { background-image: url('Pics/optimized/Maasai_Mara_National_Reserve_Kenya.jpg'); }
 .page-hero--gallery { background-image: url('Pics/lioness&cub.jpeg'); }
 .page-hero--photographer { background-image: url('Pics/Feature.jpg'); }
 
@@ -686,6 +716,8 @@ main {
     padding: 20px;
 }
 
+.lightbox.is-open { display: flex; }
+
 .lightbox-content {
     max-width: 90%;
     max-height: 80vh;
@@ -807,11 +839,23 @@ main {
     padding-top: 1rem;
 }
 
-.testi-author img {
+.testi-author img,
+.testi-avatar {
+    display: grid;
+    place-items: center;
     width: 50px;
     height: 50px;
     border-radius: 50%;
     object-fit: cover;
+    flex: 0 0 50px;
+}
+
+.testi-avatar {
+    background: var(--primary);
+    color: var(--white);
+    font-size: 0.85rem;
+    font-style: normal;
+    font-weight: 700;
 }
 
 .testi-author h4 {
@@ -938,6 +982,45 @@ main {
     width: 100%;
     height: 100%;
     border: 0;
+}
+
+.destination-photo {
+    background-position: center;
+    background-size: cover;
+}
+
+.destination-photo--masai-mara { background-image: url('Pics/optimized/Maasai_Mara_National_Reserve_Kenya.jpg'); }
+.destination-photo--tsavo-east { background-image: url('Pics/Tsavo_East.jpg'); }
+.destination-photo--tsavo-west { background-image: url('Pics/optimized/Tsavo_West_National_Park.jpg'); }
+.destination-photo--amboseli { background-image: url('Pics/optimized/Amboseli_National_Park_and_Mt._Kilimanjaro.jpg'); }
+.destination-photo--diani { background-image: url('Pics/optimized/Diani_beach.jpg'); }
+.destination-photo--lamu { background-image: url('Pics/optimized/Lamu_dhower.jpg'); }
+.destination-photo--ol-pejeta { background-image: url('Pics/optimized/Ol_Pejeta_.jpg'); }
+.destination-photo--mombasa { background-image: url('Pics/optimized/Mombasa_skyline.jpg'); }
+.destination-photo--tafaria { background-image: url('Pics/optimized/tafaria-castle-.jpg'); }
+.destination-photo--lake-nakuru { background-image: url('Pics/optimized/Lake_Nakuru_National_Park.jpg'); }
+.destination-photo--nairobi { background-image: url('Pics/optimized/A_Nairobi_National_Park.jpg'); }
+.destination-photo--wasini { background-image: url('Pics/optimized/Wasini_Island_.jpg'); }
+
+.footer-logo {
+    max-height: 50px;
+    width: auto;
+}
+
+.footer-bottom a {
+    display: inline-block;
+    margin-top: 0.5rem;
+    color: inherit;
+    text-underline-offset: 3px;
+}
+
+.privacy-content {
+    max-width: 850px;
+}
+
+.privacy-content h2 {
+    margin: 2rem 0 0.75rem;
+    color: var(--dark);
 }
 
 /* =========================================
