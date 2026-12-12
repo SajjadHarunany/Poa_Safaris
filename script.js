@@ -1,7 +1,18 @@
 document.addEventListener("DOMContentLoaded", () => {
-    // --- Branded welcome splash (All Pages) ---
+    // --- Show the welcome splash once per browser tab session ---
     const splashScreen = document.getElementById('splash-screen');
-    if (splashScreen) {
+    let hasSeenSplash = false;
+    try {
+        hasSeenSplash = sessionStorage.getItem('poa-splash-seen') === 'true';
+        sessionStorage.setItem('poa-splash-seen', 'true');
+    } catch (error) {
+        // Continue without session persistence if storage is unavailable.
+    }
+
+    if (splashScreen && hasSeenSplash) {
+        splashScreen.remove();
+    } else if (splashScreen) {
+        splashScreen.hidden = false;
         window.setTimeout(() => {
             splashScreen.classList.add('is-hidden');
             window.setTimeout(() => splashScreen.remove(), 260);
